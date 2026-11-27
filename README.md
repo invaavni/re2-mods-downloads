@@ -5,9 +5,11 @@ here. The kit's `Install.bat` downloads a file only if you select that mod, and 
 
 | Release | File | Mod |
 |---|---|---|
-| `v1.26` | `spanish-voices-v1.26-30f45490.zip` | Spanish voices: dubbing of the intro, the ending and the tutorials |
+| `v1.26` | `spanish-voices-49e8a283.zip` | Spanish voices: dubbing of the intro, the ending and the tutorials |
 
-The release name is the game version (Steam) the files are made for.
+Each release is named after the game version (Steam) where its files first appeared. A file that does not
+change in a later game version is not uploaded again: the newer kits download it from the older release. So
+old releases must not be deleted.
 
 ---
 
@@ -19,6 +21,8 @@ usarlo.
 
 | Release | Fichero | Mod |
 |---|---|---|
-| `v1.26` | `spanish-voices-v1.26-30f45490.zip` | Voces en español: doblaje de la introducción, el final y los tutoriales |
+| `v1.26` | `spanish-voices-49e8a283.zip` | Voces en español: doblaje de la introducción, el final y los tutoriales |
 
-El nombre del release es la versión del juego (Steam) para la que están hechos los ficheros.
+Cada release se llama como la versión del juego (Steam) en la que aparecieron sus ficheros. Un fichero que no
+cambia en una versión posterior no se vuelve a subir: los kits nuevos lo descargan del release antiguo. Por eso
+no hay que borrar los releases antiguos.
