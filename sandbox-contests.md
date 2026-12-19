@@ -1,10 +1,13 @@
-# Sandbox cooking contests (`sandbox-contests`) 1.0.0
+# Sandbox cooking contests (`sandbox-contests`) 1.1.0
 
-_Restaurant Empire II mods, kit 1.0.0, for the Steam version of the game (v1.30). [All mods](README.md)._
+_Restaurant Empire II mods, kit 1.1.0, for the Steam version of the game (v1.30). [All mods](README.md)._
 
 The stadiums of sandbox mode (and the Munich Circus, which has no stadium) hold **cooking contests every month**.
 
-* Each month, every venue draws one of its contests. You can enter once a month at each venue, win or lose.
+* Each month, every venue draws one of its contests at random, all with the same chance. You can enter once a month at
+  each venue, win or lose.
+* No contest requires winning another one first. (In the original game, **Master** contests require first place in
+  the Italian, French and American National Cooking Contest 1; the mod removes that requirement in sandbox mode.)
 * Contests go from local to grand master level. Each one comes as **normal** or **elite** (better rivals, double entry fee,
   bigger prize), and either with the campaign recipes or with recipes no contest of the game used.
 * Every round can be won: no rival scores more than what the best possible dish allows, minus 2 points.

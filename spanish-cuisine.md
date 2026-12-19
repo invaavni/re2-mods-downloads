@@ -1,6 +1,6 @@
 # Spanish cuisine (`spanish-cuisine`) 1.0.0
 
-_Restaurant Empire II mods, kit 1.0.0, for the Steam version of the game (v1.30). [All mods](README.md)._
+_Restaurant Empire II mods, kit 1.1.0, for the Steam version of the game (v1.30). [All mods](README.md)._
 
 A seventh cuisine for **sandbox mode**, with four regional restaurant types, their own furniture, buildings,
 uniforms, menus and live performances, eight chefs and a new city: **Barcelona**.

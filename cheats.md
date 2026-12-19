@@ -1,6 +1,6 @@
 # Cheats (`cheats`) 1.0.0
 
-_Restaurant Empire II mods, kit 1.0.0, for the Steam version of the game (v1.30). [All mods](README.md)._
+_Restaurant Empire II mods, kit 1.1.0, for the Steam version of the game (v1.30). [All mods](README.md)._
 
 Eight more keyboard cheats, with **Shift + Alt**. They are saved with your game and can't be undone. Also work in campaigns.
 

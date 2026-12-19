@@ -1,6 +1,6 @@
 # Endless customer events (`endless-events`) 1.0.0
 
-_Restaurant Empire II mods, kit 1.0.0, for the Steam version of the game (v1.30). [All mods](README.md)._
+_Restaurant Empire II mods, kit 1.1.0, for the Steam version of the game (v1.30). [All mods](README.md)._
 
 In sandbox mode, customers with a green arrow (who offer ingredients, recipes, suppliers...) **run out**: each event happens
 once per game. This mod fixes it, and adds expensive offers for the late game.

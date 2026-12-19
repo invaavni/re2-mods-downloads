@@ -1,6 +1,6 @@
 # Spanish translation and Spanish voices (`spanish-translation`, `spanish-voices`) 2.0.0
 
-_Restaurant Empire II mods, kit 1.0.0, for the Steam version of the game (v1.30). [All mods](README.md)._
+_Restaurant Empire II mods, kit 1.1.0, for the Steam version of the game (v1.30). [All mods](README.md)._
 
 **Spanish translation:** the whole game in Spanish: interface, help, items, ingredients, recipes, dialogues, tutorials and
 the credits of the Spanish edition. It is made on top of the current Steam version, so nothing Steam added is lost: the new

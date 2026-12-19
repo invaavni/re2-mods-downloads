@@ -1,6 +1,6 @@
 # Bulk actions (`bulk-actions`) 1.0.0
 
-_Restaurant Empire II mods, kit 1.0.0, for the Steam version of the game (v1.30). [All mods](README.md)._
+_Restaurant Empire II mods, kit 1.1.0, for the Steam version of the game (v1.30). [All mods](README.md)._
 
 Hold **Ctrl** while you click to do something to a whole category, and **Ctrl + Shift** to do it everywhere. The button tooltips
 explain it in the game. Also works in campaigns.

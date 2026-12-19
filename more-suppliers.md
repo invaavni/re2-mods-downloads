@@ -1,6 +1,6 @@
 # More ingredient suppliers (`more-suppliers`) 1.0.0
 
-_Restaurant Empire II mods, kit 1.0.0, for the Steam version of the game (v1.30). [All mods](README.md)._
+_Restaurant Empire II mods, kit 1.1.0, for the Steam version of the game (v1.30). [All mods](README.md)._
 
 35 new ingredient suppliers, offered by sandbox customers with a green arrow like the game's own. With them,
 **every ingredient has a 5-star supplier**: in the original game only 28 of the 345 ingredients used by recipes had one, and 65

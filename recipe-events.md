@@ -1,6 +1,6 @@
 # Recipes to discover (`recipe-events`) 1.0.0
 
-_Restaurant Empire II mods, kit 1.0.0, for the Steam version of the game (v1.30). [All mods](README.md)._
+_Restaurant Empire II mods, kit 1.1.0, for the Steam version of the game (v1.30). [All mods](README.md)._
 
 Sandbox games start with **a few simple recipes** for each cuisine, without optional ingredients, and you get the rest by
 playing, as in the campaign. It only changes **new sandbox games**: games already started keep all their recipes.
